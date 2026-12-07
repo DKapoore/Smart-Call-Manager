@@ -1,0 +1,320 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Voice Mail Settings — Smart Call Manager</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="e7e1ce080b15febb===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#047857',
+        'on-success': '#FFFFFF',
+        'success-container': '#D1FAE5',
+        'on-success-container': '#064E3B',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'unsupported': '#475569',
+        'on-unsupported': '#FFFFFF',
+        'unsupported-container': '#E2E8F0',
+        'on-unsupported-container': '#1E293B',
+        'light-primary': '#004BD3',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1D63FF',
+        'light-on-primary-container': '#F6F5FF',
+        'light-secondary': '#515F7A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#CFDDFD',
+        'light-on-secondary-container': '#53617C',
+        'light-tertiary': '#9F3300',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#C94300',
+        'light-on-tertiary-container': '#FFF4F1',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8F9FF',
+        'light-on-background': '#0B1C30',
+        'light-surface': '#F8F9FF',
+        'light-surface-dim': '#CBDBF5',
+        'light-surface-bright': '#F8F9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EFF4FF',
+        'light-surface-container': '#E5EEFF',
+        'light-surface-container-high': '#DCE9FF',
+        'light-surface-container-highest': '#D3E4FE',
+        'light-on-surface': '#0B1C30',
+        'light-surface-variant': '#DFE1F5',
+        'light-on-surface-variant': '#434656',
+        'light-outline': '#737687',
+        'light-outline-variant': '#C3C5D8',
+        'light-inverse-surface': '#213145',
+        'light-inverse-on-surface': '#EAF1FF',
+        'light-inverse-primary': '#B5C4FF',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#B5C4FF',
+        'dark-on-primary': '#00297B',
+        'dark-primary-container': '#1D63FF',
+        'dark-on-primary-container': '#F6F5FF',
+        'dark-secondary': '#B8C7E6',
+        'dark-on-secondary': '#223149',
+        'dark-secondary-container': '#3B4963',
+        'dark-on-secondary-container': '#AAB9D8',
+        'dark-tertiary': '#FFB59B',
+        'dark-on-tertiary': '#5C1A00',
+        'dark-tertiary-container': '#C94300',
+        'dark-on-tertiary-container': '#FFF4F1',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#031427',
+        'dark-on-background': '#D3E4FE',
+        'dark-surface': '#031427',
+        'dark-surface-dim': '#031427',
+        'dark-surface-bright': '#2A3A4F',
+        'dark-surface-container-lowest': '#000F21',
+        'dark-surface-container-low': '#0B1C30',
+        'dark-surface-container': '#102034',
+        'dark-surface-container-high': '#1B2B3F',
+        'dark-surface-container-highest': '#26364A',
+        'dark-on-surface': '#D3E4FE',
+        'dark-surface-variant': '#434656',
+        'dark-on-surface-variant': '#C3C5D8',
+        'dark-outline': '#8D90A2',
+        'dark-outline-variant': '#434656',
+        'dark-inverse-surface': '#D3E4FE',
+        'dark-inverse-on-surface': '#213145',
+        'dark-inverse-primary': '#0051E1',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Red Hat Text"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Text:wght@500;600;700&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+  <script>
+    try { if (localStorage.getItem('scm-theme') === 'dark') document.documentElement.classList.add('dark'); } catch (e) {}
+  </script>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-[430px] mx-auto bg-light-surface dark:bg-dark-surface flex flex-col pb-24">
+    <!-- App Shell Header -->
+    <header class="sticky top-0 z-20 bg-light-surface dark:bg-dark-surface border-b border-light-outline-variant/40 dark:border-dark-outline-variant/40 px-page-margin py-3 flex items-center justify-between">
+      <div class="flex items-center gap-2.5">
+        <div class="w-9 h-9 rounded-md bg-light-primary-container text-light-on-primary-container flex items-center justify-center shadow-sm">
+          <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">voicemail</span>
+        </div>
+        <h1 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Voice Mail</h1>
+      </div>
+      <a href="../voicemail-inbox/VoiceMessageInbox.html" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-md bg-light-secondary-container dark:bg-dark-secondary-container text-light-primary dark:text-dark-primary font-label text-label-md" data-design-text-token="label-md">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">inbox</span>
+        Inbox (2)
+      </a>
+    </header>
+
+    <main class="flex flex-col gap-section px-page-margin pt-4">
+      <!-- Master Switch & Integration Status -->
+      <section class="bg-light-surface-container-lowest dark:bg-dark-surface-container rounded-lg p-4 shadow-sm border border-light-outline-variant/40 dark:border-dark-outline-variant/40 flex flex-col gap-3">
+        <div class="flex items-center justify-between gap-3">
+          <div>
+            <h2 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Voice Mail Service</h2>
+            <p class="font-body text-body-sm text-success" data-design-text-token="body-sm">SIM 1 Connected · Carrier Visual VM</p>
+          </div>
+          <button type="button" role="switch" aria-checked="true" aria-label="Enable Voice Mail" class="relative inline-flex h-8 w-14 shrink-0 items-center rounded-full border-2 border-transparent bg-light-primary-container p-0.5">
+            <span class="pointer-events-none inline-block h-6 w-6 translate-x-6 rounded-full bg-light-on-primary shadow-sm"></span>
+          </button>
+        </div>
+        <div class="p-3 rounded-md bg-unsupported-container text-on-unsupported-container flex items-start gap-2">
+          <span class="material-symbols-outlined text-[18px] shrink-0 mt-0.5" aria-hidden="true">info</span>
+          <p class="font-body text-body-sm" data-design-text-token="body-sm">
+            SIM 2 (Jio True5G) does not expose automatic Android call-audio voicemail integration. Use SIM 1 or carrier forwarding.
+          </p>
+        </div>
+      </section>
+
+      <!-- Greeting Message -->
+      <section class="bg-light-surface-container-lowest dark:bg-dark-surface-container rounded-lg p-4 shadow-sm border border-light-outline-variant/40 dark:border-dark-outline-variant/40 flex flex-col gap-3">
+        <div class="flex items-center justify-between">
+          <h2 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Greeting Message</h2>
+          <div class="flex items-center gap-1">
+            <button type="button" class="px-2.5 py-1 rounded-DEFAULT bg-light-primary-container text-light-on-primary-container font-label text-label-sm" data-design-text-token="label-sm">SIM 1</button>
+            <button type="button" class="px-2.5 py-1 rounded-DEFAULT bg-light-surface-container-low dark:bg-dark-surface-container-high text-light-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">SIM 2</button>
+          </div>
+        </div>
+        <blockquote class="p-3 rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-high font-body text-body-md text-light-on-surface dark:text-dark-on-surface text-pretty" data-design-text-token="body-md">
+          &#34;Hello, abhi main available nahi hoon. Kripya beep ke baad apna message chhodein. Main aapko jald hi call back karunga. Thank you.&#34;
+        </blockquote>
+        <div class="grid grid-cols-2 gap-2">
+          <a href="../greeting-recording/GreetingRecording.html" class="min-h-[44px] px-3 py-2 rounded-md bg-light-primary-container text-light-on-primary-container font-label text-label-md flex items-center justify-center gap-1.5" data-design-text-token="label-md">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">mic</span>Record Greeting
+          </a>
+          <button type="button" class="min-h-[44px] px-3 py-2 rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-high text-light-primary dark:text-dark-primary font-label text-label-md flex items-center justify-center gap-1.5" data-design-text-token="label-md">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">play_arrow</span>Play Preview
+          </button>
+          <a href="../greeting-recording/GreetingRecording.html" class="min-h-[44px] px-3 py-2 rounded-md border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface font-label text-label-md flex items-center justify-center gap-1.5" data-design-text-token="label-md">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">refresh</span>Replace
+          </a>
+          <button type="button" onclick="document.getElementById(&#39;vm-delete-dialog&#39;).classList.remove(&#39;hidden&#39;)" class="min-h-[44px] px-3 py-2 rounded-md text-light-error dark:text-dark-error hover:bg-light-error-container/40 font-label text-label-md flex items-center justify-center gap-1.5" data-design-text-token="label-md">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">delete</span>Delete
+          </button>
+        </div>
+      </section>
+
+      <!-- Beep Settings -->
+      <section class="bg-light-surface-container-lowest dark:bg-dark-surface-container rounded-lg p-4 shadow-sm border border-light-outline-variant/40 dark:border-dark-outline-variant/40 flex flex-col gap-3">
+        <div class="flex items-center justify-between">
+          <h2 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Beep Settings</h2>
+          <button type="button" role="switch" aria-checked="true" aria-label="Enable Beep" class="relative inline-flex h-8 w-14 shrink-0 items-center rounded-full border-2 border-transparent bg-light-primary-container p-0.5">
+            <span class="pointer-events-none inline-block h-6 w-6 translate-x-6 rounded-full bg-light-on-primary shadow-sm"></span>
+          </button>
+        </div>
+        <div class="flex items-center gap-2">
+          <select aria-label="Select Beep Sound" class="flex-1 min-h-[44px] px-3 py-2 rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-high border border-light-outline-variant/50 font-body text-body-md">
+            <option>Classic Tone (800 Hz)</option>
+            <option>Soft Chime</option>
+            <option>Double Pulse</option>
+          </select>
+          <button type="button" class="min-h-[44px] px-4 py-2 rounded-md border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-md text-light-primary dark:text-dark-primary" data-design-text-token="label-md">Preview</button>
+        </div>
+      </section>
+
+      <!-- Recording Settings -->
+      <section class="bg-light-surface-container-lowest dark:bg-dark-surface-container rounded-lg p-4 shadow-sm border border-light-outline-variant/40 dark:border-dark-outline-variant/40 flex flex-col gap-3">
+        <h2 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Recording Settings</h2>
+        <div class="flex flex-col gap-1.5">
+          <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Maximum Duration</span>
+          <div class="grid grid-cols-3 gap-2">
+            <button type="button" class="min-h-[40px] rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-high font-mono text-mono-sm">30s</button>
+            <button type="button" class="min-h-[40px] rounded-md bg-light-primary-container text-light-on-primary-container font-mono text-mono-sm">60s</button>
+            <button type="button" class="min-h-[40px] rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-high font-mono text-mono-sm">120s</button>
+          </div>
+        </div>
+        <div class="flex items-center justify-between pt-2">
+          <span class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="body-md">Automatic Recording Stop</span>
+          <button type="button" role="switch" aria-checked="true" aria-label="Automatic Recording Stop" class="relative inline-flex h-8 w-14 shrink-0 items-center rounded-full border-2 border-transparent bg-light-primary-container p-0.5">
+            <span class="pointer-events-none inline-block h-6 w-6 translate-x-6 rounded-full bg-light-on-primary shadow-sm"></span>
+          </button>
+        </div>
+        <div class="flex items-center justify-between">
+          <span class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="body-md">Schedule-Based Activation</span>
+          <button type="button" role="switch" aria-checked="false" aria-label="Schedule-Based Activation" class="relative inline-flex h-8 w-14 shrink-0 items-center rounded-full border-2 border-light-outline bg-light-surface-variant p-0.5">
+            <span class="pointer-events-none inline-block h-6 w-6 translate-x-0 rounded-full bg-light-outline shadow-sm"></span>
+          </button>
+        </div>
+        <div class="flex flex-col gap-1.5 pt-1">
+          <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Trigger Mode</span>
+          <div class="grid grid-cols-2 gap-2">
+            <button type="button" class="min-h-[40px] px-3 rounded-md bg-light-primary-container text-light-on-primary-container font-label text-label-sm">All Callers</button>
+            <button type="button" class="min-h-[40px] px-3 rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-high font-label text-label-sm">Selected Numbers</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Delete Greeting Confirmation -->
+    <div id="vm-delete-dialog" class="hidden fixed inset-0 z-50 bg-light-scrim/50 flex items-center justify-center p-4" role="dialog" aria-modal="true">
+      <div class="w-full max-w-[340px] rounded-xl bg-light-surface-container-lowest dark:bg-dark-surface-container p-6 shadow-xl flex flex-col gap-4">
+        <h2 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-md">Delete custom greeting?</h2>
+        <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">SIM 1 will revert to the default system greeting until you record a new one.</p>
+        <div class="flex items-center justify-end gap-2">
+          <button type="button" onclick="document.getElementById(&#39;vm-delete-dialog&#39;).classList.add(&#39;hidden&#39;)" class="min-h-[44px] px-4 py-2 rounded-md text-light-primary font-label text-label-lg">Cancel</button>
+          <button type="button" onclick="document.getElementById(&#39;vm-delete-dialog&#39;).classList.add(&#39;hidden&#39;)" class="min-h-[44px] px-4 py-2 rounded-md bg-light-error text-light-on-error font-label text-label-lg">Delete Greeting</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <nav aria-label="Primary navigation" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[430px] z-30 bg-light-surface-container-lowest dark:bg-dark-surface-container-low border-t border-light-outline-variant/50 dark:border-dark-outline-variant/50 px-2 py-2 grid grid-cols-5">
+      <a href="../dashboard/Dashboard.html" class="flex flex-col items-center gap-1 py-1 text-light-on-surface-variant dark:text-dark-on-surface-variant">
+        <span class="px-4 py-1 rounded-full"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">home</span></span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Home</span>
+      </a>
+      <a href="../forwarding-rules/SmartForwardingRules.html" class="flex flex-col items-center gap-1 py-1 text-light-on-surface-variant dark:text-dark-on-surface-variant">
+        <span class="px-4 py-1 rounded-full"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">rule</span></span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Rules</span>
+      </a>
+      <a href="../voicemail-settings/VoiceMailSettings.html" aria-current="page" class="flex flex-col items-center gap-1 py-1 text-light-primary dark:text-dark-primary">
+        <span class="px-4 py-1 rounded-full bg-light-secondary-container dark:bg-dark-secondary-container"><span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">voicemail</span></span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Voice Mail</span>
+      </a>
+      <a href="../call-history/CallHistory.html" class="flex flex-col items-center gap-1 py-1 text-light-on-surface-variant dark:text-dark-on-surface-variant">
+        <span class="px-4 py-1 rounded-full"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">history</span></span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">History</span>
+      </a>
+      <a href="../settings/Settings.html" class="flex flex-col items-center gap-1 py-1 text-light-on-surface-variant dark:text-dark-on-surface-variant">
+        <span class="px-4 py-1 rounded-full"><span class="material-symbols-outlined text-[20px]" aria-hidden="true">settings</span></span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Settings</span>
+      </a>
+    </nav>
+  </div>
+
+
+</body></html>

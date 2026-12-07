@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SmartCallManager" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#031427</item>
+        <item name="android:navigationBarColor">#031427</item>
+    </style>
+</resources>

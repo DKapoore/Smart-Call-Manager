@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Exclude sensitive phone logs and audio recordings from automatic cloud backup -->
+    <exclude domain="database" path="." />
+    <exclude domain="file" path="greetings/" />
+    <exclude domain="file" path="voicemails/" />
+</full-backup-content>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Smart Call Manager</string>
+    <string name="app_tagline">Dual-SIM call forwarding, caller rules, and carrier-transparent voicemail.</string>
+    <string name="voicemail_limitation_notice">Android cellular calls cannot be answered or recorded independently by third-party apps. Real caller voicemail requires carrier Visual Voicemail or a configured SIP/PBX gateway.</string>
+    <string name="forwarding_limitation_notice">Third-party apps cannot selectively redirect an already-ringing cellular call per caller number using CallScreeningService. Carrier USSD/MMI forwarding applies per SIM line; selective per-caller routing requires SIP/PBX integration.</string>
+</resources>

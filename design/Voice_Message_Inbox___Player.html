@@ -1,0 +1,338 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Voice Message Inbox &amp; Player — Smart Call Manager</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="e7e1ce080b15febb===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#047857',
+        'on-success': '#FFFFFF',
+        'success-container': '#D1FAE5',
+        'on-success-container': '#064E3B',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'unsupported': '#475569',
+        'on-unsupported': '#FFFFFF',
+        'unsupported-container': '#E2E8F0',
+        'on-unsupported-container': '#1E293B',
+        'light-primary': '#004BD3',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1D63FF',
+        'light-on-primary-container': '#F6F5FF',
+        'light-secondary': '#515F7A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#CFDDFD',
+        'light-on-secondary-container': '#53617C',
+        'light-tertiary': '#9F3300',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#C94300',
+        'light-on-tertiary-container': '#FFF4F1',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8F9FF',
+        'light-on-background': '#0B1C30',
+        'light-surface': '#F8F9FF',
+        'light-surface-dim': '#CBDBF5',
+        'light-surface-bright': '#F8F9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EFF4FF',
+        'light-surface-container': '#E5EEFF',
+        'light-surface-container-high': '#DCE9FF',
+        'light-surface-container-highest': '#D3E4FE',
+        'light-on-surface': '#0B1C30',
+        'light-surface-variant': '#DFE1F5',
+        'light-on-surface-variant': '#434656',
+        'light-outline': '#737687',
+        'light-outline-variant': '#C3C5D8',
+        'light-inverse-surface': '#213145',
+        'light-inverse-on-surface': '#EAF1FF',
+        'light-inverse-primary': '#B5C4FF',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#B5C4FF',
+        'dark-on-primary': '#00297B',
+        'dark-primary-container': '#1D63FF',
+        'dark-on-primary-container': '#F6F5FF',
+        'dark-secondary': '#B8C7E6',
+        'dark-on-secondary': '#223149',
+        'dark-secondary-container': '#3B4963',
+        'dark-on-secondary-container': '#AAB9D8',
+        'dark-tertiary': '#FFB59B',
+        'dark-on-tertiary': '#5C1A00',
+        'dark-tertiary-container': '#C94300',
+        'dark-on-tertiary-container': '#FFF4F1',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#031427',
+        'dark-on-background': '#D3E4FE',
+        'dark-surface': '#031427',
+        'dark-surface-dim': '#031427',
+        'dark-surface-bright': '#2A3A4F',
+        'dark-surface-container-lowest': '#000F21',
+        'dark-surface-container-low': '#0B1C30',
+        'dark-surface-container': '#102034',
+        'dark-surface-container-high': '#1B2B3F',
+        'dark-surface-container-highest': '#26364A',
+        'dark-on-surface': '#D3E4FE',
+        'dark-surface-variant': '#434656',
+        'dark-on-surface-variant': '#C3C5D8',
+        'dark-outline': '#8D90A2',
+        'dark-outline-variant': '#434656',
+        'dark-inverse-surface': '#D3E4FE',
+        'dark-inverse-on-surface': '#213145',
+        'dark-inverse-primary': '#0051E1',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Red Hat Text"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Text:wght@500;600;700&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+  <script>
+    try { if (localStorage.getItem('scm-theme') === 'dark') document.documentElement.classList.add('dark'); } catch (e) {}
+  </script>
+</head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-[430px] mx-auto bg-light-surface dark:bg-dark-surface flex flex-col pb-8">
+    <header class="sticky top-0 z-20 bg-light-surface dark:bg-dark-surface border-b border-light-outline-variant/40 dark:border-dark-outline-variant/40 px-page-margin py-3 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <a href="../voicemail-settings/VoiceMailSettings.html" aria-label="Back to Voice Mail" class="inline-flex items-center justify-center w-11 h-11 rounded-full hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">arrow_back</span>
+        </a>
+        <h1 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Voice Message Inbox</h1>
+      </div>
+      <span class="px-2.5 py-1 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm tabular-nums" data-design-text-token="label-sm">2 Unread</span>
+    </header>
+
+    <main class="flex flex-col gap-4 px-page-margin pt-4">
+      <!-- Filter Chips -->
+      <div class="flex items-center gap-2 overflow-x-auto pb-1" role="tablist" aria-label="Filter voice messages">
+        <button type="button" onclick="filterMsgs(&#39;all&#39;, this)" class="filter-chip shrink-0 px-3.5 py-2 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md" data-design-text-token="label-md">All Messages</button>
+        <button type="button" onclick="filterMsgs(&#39;unread&#39;, this)" class="filter-chip shrink-0 px-3.5 py-2 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant/50 font-label text-label-md" data-design-text-token="label-md">Unread</button>
+        <button type="button" onclick="filterMsgs(&#39;sim1&#39;, this)" class="filter-chip shrink-0 px-3.5 py-2 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant/50 font-label text-label-md" data-design-text-token="label-md">SIM 1</button>
+        <button type="button" onclick="filterMsgs(&#39;sim2&#39;, this)" class="filter-chip shrink-0 px-3.5 py-2 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant/50 font-label text-label-md" data-design-text-token="label-md">SIM 2</button>
+        <button type="button" onclick="filterMsgs(&#39;important&#39;, this)" class="filter-chip shrink-0 px-3.5 py-2 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant/50 font-label text-label-md" data-design-text-token="label-md">Important</button>
+      </div>
+
+      <!-- Active Message + Audio Player Card -->
+      <article class="msg-card bg-light-surface-container-lowest dark:bg-dark-surface-container rounded-lg p-4 shadow-sm border-2 border-light-primary-container flex flex-col gap-3" data-sim="sim1" data-unread="true" data-important="true">
+        <div class="flex items-start justify-between gap-2">
+          <div>
+            <div class="flex items-center gap-2">
+              <h2 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Ananya Sharma</h2>
+              <span class="px-2 py-0.5 rounded-sm bg-light-primary-container text-light-on-primary-container font-label text-label-sm" data-design-text-token="label-sm">New</span>
+            </div>
+            <p class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums" data-design-text-token="mono-sm">+91 98201 11420 · Today, 10:15 AM</p>
+          </div>
+          <span class="px-2 py-0.5 rounded-sm bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">SIM 1</span>
+        </div>
+
+        <!-- Integrated Audio Player -->
+        <div class="rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-high p-3 flex flex-col gap-3">
+          <div class="flex items-center gap-2">
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">00:16</span>
+            <div class="flex-1 h-2 rounded-full bg-light-outline-variant/40 overflow-hidden">
+              <div class="w-2/5 h-full rounded-full bg-light-primary-container"></div>
+            </div>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">00:42</span>
+          </div>
+          <div class="flex items-center justify-between">
+            <button type="button" onclick="cycleSpeed(this)" class="px-2.5 py-1.5 rounded-DEFAULT bg-light-surface-container-lowest dark:bg-dark-surface-container font-mono text-mono-sm text-light-primary dark:text-dark-primary" data-design-text-token="mono-sm">1x</button>
+            <div class="flex items-center gap-3">
+              <button type="button" aria-label="Rewind 10 seconds" class="w-10 h-10 rounded-full hover:bg-light-surface-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">replay_10</span>
+              </button>
+              <button type="button" aria-label="Play or Pause" onclick="togglePlay(this)" class="w-12 h-12 rounded-full bg-light-primary-container text-light-on-primary-container flex items-center justify-center shadow-sm">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">pause</span>
+              </button>
+              <button type="button" aria-label="Forward 10 seconds" class="w-10 h-10 rounded-full hover:bg-light-surface-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">forward_10</span>
+              </button>
+            </div>
+            <button type="button" aria-label="Save Important" class="w-10 h-10 rounded-full text-light-primary dark:text-dark-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Message Actions -->
+        <footer class="grid grid-cols-4 gap-1 pt-1 border-t border-light-outline-variant/40 dark:border-dark-outline-variant/40">
+          <button type="button" class="py-2 rounded-md text-light-primary dark:text-dark-primary hover:bg-light-surface-container-low flex flex-col items-center gap-0.5">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">call</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Call Back</span>
+          </button>
+          <button type="button" class="py-2 rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low flex flex-col items-center gap-0.5">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">mark_email_read</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Read</span>
+          </button>
+          <button type="button" class="py-2 rounded-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low flex flex-col items-center gap-0.5">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">share</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Share</span>
+          </button>
+          <button type="button" class="py-2 rounded-md text-light-error dark:text-dark-error hover:bg-light-error-container/40 flex flex-col items-center gap-0.5">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">delete</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Delete</span>
+          </button>
+        </footer>
+      </article>
+
+      <!-- Second Message Card -->
+      <article class="msg-card bg-light-surface-container-lowest dark:bg-dark-surface-container rounded-lg p-4 shadow-sm border border-light-outline-variant/40 dark:border-dark-outline-variant/40 flex flex-col gap-3" data-sim="sim2" data-unread="true" data-important="false">
+        <div class="flex items-start justify-between gap-2">
+          <div>
+            <div class="flex items-center gap-2">
+              <h2 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Vikram Mehta</h2>
+              <span class="px-2 py-0.5 rounded-sm bg-light-primary-container text-light-on-primary-container font-label text-label-sm" data-design-text-token="label-sm">New</span>
+            </div>
+            <p class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums" data-design-text-token="mono-sm">+91 97654 22109 · Yesterday, 06:40 PM</p>
+          </div>
+          <span class="px-2 py-0.5 rounded-sm bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">SIM 2</span>
+        </div>
+        <div class="flex items-center justify-between gap-3 px-3 py-2 rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-high">
+          <button type="button" aria-label="Play message" class="w-9 h-9 rounded-full bg-light-primary-container text-light-on-primary-container flex items-center justify-center">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">play_arrow</span>
+          </button>
+          <div class="flex-1 flex items-center gap-1 h-6" aria-hidden="true">
+            <span class="w-1 h-3 bg-light-primary rounded-full"></span>
+            <span class="w-1 h-5 bg-light-primary rounded-full"></span>
+            <span class="w-1 h-2 bg-light-outline-variant rounded-full"></span>
+            <span class="w-1 h-4 bg-light-outline-variant rounded-full"></span>
+            <span class="w-1 h-6 bg-light-outline-variant rounded-full"></span>
+            <span class="w-1 h-3 bg-light-outline-variant rounded-full"></span>
+            <span class="w-1 h-4 bg-light-outline-variant rounded-full"></span>
+          </div>
+          <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">01:18</span>
+        </div>
+      </article>
+
+      <!-- Third Message Card -->
+      <article class="msg-card bg-light-surface-container-lowest dark:bg-dark-surface-container rounded-lg p-4 shadow-sm border border-light-outline-variant/40 dark:border-dark-outline-variant/40 flex flex-col gap-3" data-sim="sim1" data-unread="false" data-important="false">
+        <div class="flex items-start justify-between gap-2">
+          <div>
+            <div class="flex items-center gap-2">
+              <h2 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Rohan Kulkarni</h2>
+              <span class="px-2 py-0.5 rounded-sm bg-light-surface-variant dark:bg-dark-surface-container-highest text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">Listened</span>
+            </div>
+            <p class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums" data-design-text-token="mono-sm">+91 98112 33445 · Dec 05, 02:10 PM</p>
+          </div>
+          <span class="px-2 py-0.5 rounded-sm bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">SIM 1</span>
+        </div>
+        <div class="flex items-center justify-between gap-3 px-3 py-2 rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-high">
+          <button type="button" aria-label="Play message" class="w-9 h-9 rounded-full bg-light-primary-container text-light-on-primary-container flex items-center justify-center">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">play_arrow</span>
+          </button>
+          <div class="flex-1 flex items-center gap-1 h-6" aria-hidden="true">
+            <span class="w-1 h-4 bg-light-outline-variant rounded-full"></span>
+            <span class="w-1 h-2 bg-light-outline-variant rounded-full"></span>
+            <span class="w-1 h-5 bg-light-outline-variant rounded-full"></span>
+            <span class="w-1 h-3 bg-light-outline-variant rounded-full"></span>
+            <span class="w-1 h-4 bg-light-outline-variant rounded-full"></span>
+          </div>
+          <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">00:29</span>
+        </div>
+      </article>
+    </main>
+  </div>
+
+  <script>
+    var speeds = ['1x', '1.5x', '2x'];
+    var speedIdx = 0;
+    function cycleSpeed(btn) {
+      speedIdx = (speedIdx + 1) % speeds.length;
+      btn.textContent = speeds[speedIdx];
+    }
+    function togglePlay(btn) {
+      var icon = btn.querySelector('span');
+      icon.textContent = icon.textContent === 'pause' ? 'play_arrow' : 'pause';
+    }
+    function filterMsgs(type, chip) {
+      var chips = document.querySelectorAll('.filter-chip');
+      chips.forEach(function (c) {
+        c.className = 'filter-chip shrink-0 px-3.5 py-2 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant/50 font-label text-label-md';
+      });
+      chip.className = 'filter-chip shrink-0 px-3.5 py-2 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md';
+      document.querySelectorAll('.msg-card').forEach(function (card) {
+        var show = type === 'all' ||
+          (type === 'unread' && card.dataset.unread === 'true') ||
+          (type === 'sim1' && card.dataset.sim === 'sim1') ||
+          (type === 'sim2' && card.dataset.sim === 'sim2') ||
+          (type === 'important' && card.dataset.important === 'true');
+        card.classList.toggle('hidden', !show);
+      });
+    }
+  </script>
+
+
+</body></html>

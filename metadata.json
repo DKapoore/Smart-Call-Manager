@@ -1,0 +1,6 @@
+{
+  "name": "Smart Call Manager",
+  "description": "Dual-SIM call forwarding, caller rules, and carrier-transparent voicemail manager.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
