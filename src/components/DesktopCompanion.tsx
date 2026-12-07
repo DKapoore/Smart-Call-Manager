@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { useApp } from '../context/AppContext';
 import { ScreenId, SimSlot } from '../types/scm';
+import { PWAInstallCard } from './PWAInstallCard';
 
 const SCREEN_GROUPS: { title: string; items: { id: ScreenId; label: string }[] }[] = [
   {
@@ -49,6 +50,8 @@ export function DesktopCompanion() {
 
   return (
     <aside className="hidden lg:flex flex-col gap-5 w-[320px] shrink-0">
+      <PWAInstallCard compact />
+
       {/* Screen Directory */}
       <div className="bg-light-surface-container-lowest dark:bg-dark-surface-container rounded-lg p-5 border border-light-outline-variant/40 dark:border-dark-outline-variant/40 flex flex-col gap-4">
         <div className="flex items-center justify-between gap-2">

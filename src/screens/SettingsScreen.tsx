@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { BottomNav } from '../components/BottomNav';
+import { PWAInstallCard } from '../components/PWAInstallCard';
 import { useApp } from '../context/AppContext';
 
 export function SettingsScreen() {
@@ -32,6 +33,8 @@ export function SettingsScreen() {
       </header>
 
       <main className="flex-1 flex flex-col gap-4 px-page-margin pt-4 pb-24 lg:pb-6">
+        <PWAInstallCard />
+
         {/* Theme Selection */}
         <section className="bg-light-surface-container-lowest dark:bg-dark-surface-container rounded-lg p-4 border border-light-outline-variant/40 dark:border-dark-outline-variant/40 flex flex-col gap-3">
           <h2 className="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">

@@ -1,5 +1,6 @@
 import React from 'react';
 import { DesktopCompanion } from './components/DesktopCompanion';
+import { OfflineIndicator } from './components/PWAInstallCard';
 import { Toast } from './components/Toast';
 import { AppProvider, useApp } from './context/AppContext';
 import { AddEditRuleScreen } from './screens/AddEditRuleScreen';
@@ -68,6 +69,7 @@ export default function App() {
             <Toast />
           </div>
         </div>
+        <OfflineIndicator />
       </div>
     </AppProvider>
   );
